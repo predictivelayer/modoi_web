@@ -1,5 +1,6 @@
 /**
- * Modoi pricing — Paddle Billing overlay checkout (pricing.html).
+ * Modoi pricing — Paddle Billing overlay checkout (https://modoi.ai/pricing.html).
+ * Default payment link: ?_ptxn= opens after Paddle.Initialize on this page.
  */
 (function () {
   var PADDLE_JS = "https://cdn.paddle.com/paddle/v2/paddle.js";
